@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maynooth Student Managed Fund</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900">
+
+    <!-- Hero Section with merged Navigation Bar -->
+    <header class="py-20 md:py-32 relative overflow-hidden bg-cover bg-center rounded-b-3xl" style="background-image: url('https://i.imgur.com/YKucaTb.jpeg');">
+        <!-- Background Overlay -->
+        <div class="absolute inset-0 bg-black/50"></div>
+
+        <body class="bg-slate-50 text-slate-900">
+
+            <!-- Floating Navigation Bar -->
+            <nav class="fixed top-4 left-1/2 transform -translate-x-1/2 w-[95%] max-w-7xl z-50">
+                <div class="px-6 py-4 flex justify-between items-center bg-white rounded-3xl shadow-xl transition-all transform hover:scale-[1.01] duration-300">
+                    <!-- Left: Logo -->
+                    <a href="index.html" class="h-20">
+                        <img src="https://i.imgur.com/i047x7r.jpeg" alt="MSMF Logo" class="h-full">
+                    </a>
+                    
+                    <!-- Mobile Menu Toggle -->
+                    <div class="md:hidden">
+                        <button id="menu-toggle" class="text-slate-900 focus:outline-none">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                            </svg>
+                        </button>
+                    </div>
+        
+                    <!-- Center: Nav Links -->
+                    <div id="nav-menu" class="hidden md:flex flex-col md:flex-row md:items-center md:space-x-8 mt-4 md:mt-0 flex-grow justify-center">
+                        <a href="index.html#about" class="block py-2 px-4 rounded-lg hover:bg-slate-200 transition">About Us</a>
+                        
+                        <!-- Events Dropdown -->
+                        <div class="relative group">
+                            <button class="block py-2 px-4 rounded-lg hover:bg-slate-200 transition focus:outline-none">
+                                Events
+                            </button>
+                            <div class="absolute hidden group-hover:block top-full left-0 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5">
+                                <div class="py-1">
+                                    <a href="events.html#future-events" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Future Events</a>
+                                    <a href="events.html#past-events" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Past Events</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <a href="news.html" class="block py-2 px-4 rounded-lg hover:bg-slate-200 transition">News</a>
+        
+                        <a href="index.html#team" class="block py-2 px-4 rounded-lg hover:bg-slate-200 transition">Our Team</a>
+                        <a href="index.html#contact" class="block py-2 px-4 rounded-lg hover:bg-slate-200 transition">Contact</a>
+                    </div>
+        
+                    <!-- Right: Join Us Button -->
+                    <a href="https://mulife.ie/society/investors" target="_blank" class="hidden md:inline-block bg-sky-500 text-white px-6 py-2 rounded-full font-medium shadow-lg hover:bg-sky-600 transition-colors">Join Us</a>
+                </div>
+            </nav>
+
+        <!-- Hero Section Content -->
+        <div class="container mx-auto px-6 text-center relative z-10 pt-28">
+            <h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-4">
+                The Maynooth Student <br class="hidden md:block"> Managed Fund
+            </h1>
+            <p class="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl mx-auto">
+                Empowering the next generation of financial leaders through real-world investment experience and collaborative learning.
+            </p>
+            <a href="#contact" class="inline-block bg-sky-500 text-white px-8 py-3 rounded-full font-medium text-lg shadow-2xl hover:bg-sky-600 transition-colors transform hover:scale-105">
+                Learn More
+            </a>
+        </div>
+    </header>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20">
+        <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="text-sm font-semibold text-sky-600 uppercase tracking-wider">Our Mission</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 leading-tight">
+                    Hands-on Experience for Future Professionals
+                </h2>
+                <p class="text-slate-600 text-lg leading-relaxed">
+                    Our aim for this year is to lay the foundations for Maynooth’s first Student Managed Fund, which we hope to launch with real capital by the end of the year. This will put Maynooth among only a handful of Irish universities with a student-led investment portfolio.                </p>
+                <p class="text-slate-600 text-lg leading-relaxed">
+                    Throughout the year, we will run bi-weekly workshops, guest speaker events, and stock discussions, giving members the chance to explore topics like fundamental and technical analysis in a practical way. We plan to run internal competitions for our members, as well as take part in external competitions.                 </p>
+            </div>
+            <div class="rounded-3xl overflow-hidden shadow-2xl transform hover:scale-105 transition-transform duration-300">
+                <img src="https://i.imgur.com/idG5a2c.jpeg" alt="A photograph of the Maynooth Student Managed Fund team at an event" class="w-full h-auto">
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team Section -->
+    <section id="team" class="py-20 bg-slate-100 rounded-3xl mx-6">
+        <div class="container mx-auto px-6 text-center">
+            <span class="text-sm font-semibold text-sky-600 uppercase tracking-wider">2025/2026 Committee</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mt-2 mb-12">
+                Meet Our Dedicated Team
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Team Member Card 1 -->
+                <div class="bg-slate-200 rounded-2xl p-6 shadow-xl transition-all hover:scale-105">
+                    <img src="https://i.imgur.com/lLGs683.jpeg" alt="Peter Brennan's profile picture" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold text-slate-900">Peter Brennan</h3>
+                    <p class="text-sky-600">President</p>
+                </div>
+                <!-- Team Member Card 2 -->
+                <div class="bg-slate-200 rounded-2xl p-6 shadow-xl transition-all hover:scale-105">
+                    <img src="https://i.imgur.com/6IBJIAn.jpeg" alt="Megan Kennedy's profile picture" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold text-slate-900">Megan Kennedy</h3>
+                    <p class="text-sky-600">Vice President</p>
+                </div>
+                <!-- Team Member Card 3 -->
+                
+                <!-- Team Member Card 4 -->
+                
+                <div class="bg-slate-200 rounded-2xl p-6 shadow-xl transition-all hover:scale-105">
+                    <img src="https://i.imgur.com/aOAfmAq.jpeg" alt="Kevin Clancy's profile picture" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold text-slate-900">Kevin Clancy</h3>
+                    <p class="text-sky-600">Treasurer</p>
+                </div>
+                <div class="bg-slate-200 rounded-2xl p-6 shadow-xl transition-all hover:scale-105">
+                    <img src="https://i.imgur.com/J1rxkIK.jpeg" alt="Conor McEvoy's profile picture" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold text-slate-900">Conor McEvoy</h3>
+                    <p class="text-sky-600">Public Relations Officer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Contact Section -->
+    <section id="contact" class="py-20 text-center">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <span class="text-sm font-semibold text-sky-600 uppercase tracking-wider">Get Involved</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mt-2 mb-6">
+                Ready to Join the Fund?
+            </h2>
+            <p class="text-lg text-slate-600 mb-8">
+                We are always looking for passionate and driven students to join our team. Fill out the form below or contact us to learn more about the application process and our upcoming events.
+            </p>
+            <form action="mailto:investors@mulife.ie" method="POST" enctype="text/plain" class="bg-slate-200 p-8 rounded-3xl shadow-2xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <input type="text" name="name" placeholder="Your Name" class="bg-white text-slate-900 rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-sky-500 transition-colors">
+                    <input type="email" name="email" placeholder="Your Email" class="bg-white text-slate-900 rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-sky-500 transition-colors">
+                </div>
+                <textarea name="message" placeholder="Your Message" rows="4" class="w-full mt-6 bg-white text-slate-900 rounded-xl p-4 focus:outline-none focus:ring-2 focus:ring-sky-500 transition-colors"></textarea>
+                <button type="submit" class="mt-6 inline-block bg-sky-500 text-white px-8 py-3 rounded-full font-medium text-lg shadow-lg hover:bg-sky-600 transition-colors">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-100 border-t border-slate-300 py-10">
+        <div class="container mx-auto px-6 text-center text-sm text-slate-500">
+            <p>&copy; 2024 Maynooth Student Managed Fund. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        // Toggle mobile navigation menu
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('hidden');
+            navMenu.classList.toggle('flex');
+        });
+    </script>
+</body>
+</html>

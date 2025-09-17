@@ -1,0 +1,149 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSMF News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Floating Navigation Bar -->
+    <nav class="fixed top-4 left-1/2 transform -translate-x-1/2 w-[95%] max-w-7xl z-50">
+        <div class="px-6 py-4 flex justify-between items-center bg-white rounded-3xl shadow-xl transition-all transform hover:scale-[1.01] duration-300">
+            <!-- Left: Logo -->
+            <a href="index.html" class="h-20">
+                <img src="https://i.imgur.com/i047x7r.jpeg" alt="MSMF Logo" class="h-full">
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-slate-900 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Center: Nav Links -->
+            <div id="nav-menu" class="hidden md:flex flex-col md:flex-row md:items-center md:space-x-8 mt-4 md:mt-0 flex-grow justify-center">
+                <a href="index.html#about" class="block py-2 px-4 rounded-lg hover:bg-slate-200 transition">About Us</a>
+                
+                <!-- Events Dropdown -->
+                <div class="relative group">
+                    <button class="block py-2 px-4 rounded-lg hover:bg-slate-200 transition focus:outline-none">
+                        Events
+                    </button>
+                    <div class="absolute hidden group-hover:block top-full left-0 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5">
+                        <div class="py-1">
+                            <a href="events.html#future-events" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Future Events</a>
+                            <a href="events.html#past-events" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Past Events</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="news.html" class="block py-2 px-4 rounded-lg hover:bg-slate-200 transition">News</a>
+
+                <a href="index.html#team" class="block py-2 px-4 rounded-lg hover:bg-slate-200 transition">Our Team</a>
+                <a href="index.html#contact" class="block py-2 px-4 rounded-lg hover:bg-slate-200 transition">Contact</a>
+            </div>
+
+            <!-- Right: Join Us Button -->
+            <a href="https://mulife.ie/society/investors" target="_blank" class="hidden md:inline-block bg-sky-500 text-white px-6 py-2 rounded-full font-medium shadow-lg hover:bg-sky-600 transition-colors">Join Us</a>
+        </div>
+    </nav>
+
+    <!-- Weekly News Section -->
+    <section id="weekly-news" class="py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mt-2 mb-12">
+                Weekly News Snippet
+            </h2>
+            <div class="bg-white rounded-2xl p-8 shadow-md">
+                <h3 class="text-xl font-bold mb-4 text-sky-600"></h3>
+                <p class="text-slate-600 mb-4">
+                   <!--The global market has shown a strong rally this week, primarily fueled by robust earnings reports from major technology companies. Investors are optimistic about the sector's growth trajectory and its ability to withstand economic uncertainties. The MSMF is closely monitoring these developments to identify potential opportunities.-->
+                </p>
+                <p class="text-sm text-slate-500 font-medium">
+                    <span class="font-bold">Date:</span> 
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Past News Section -->
+    <section id="past-news" class="py-20 bg-slate-100">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mt-2 mb-12">
+                Past News
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Past News Snippet 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-md">
+                    <h3 class="text-2xl font-bold mb-4 text-sky-600"></h3>
+                    <p class="text-slate-600 mb-4">
+                       <!-- Our Q3 performance report is now available. The fund demonstrated resilience in a volatile market, with our strategic asset allocation paying off.
+                    -->  </p>
+                    <p class="text-sm text-slate-500 font-medium">
+                        <span class="font-bold">Date:</span> 
+                    </p>
+                </div>
+                <!-- Past News Snippet 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-md">
+                    <h3 class="text-2xl font-bold mb-4 text-sky-600"><!--New Research Paper on Sustainable Investing</h3>
+                --><p class="text-slate-600 mb-4">
+                       <!-- The MSMF Research Team has published a new paper exploring the financial benefits of integrating ESG (Environmental, Social, and Governance) factors into investment decisions.
+                -->  </p>
+                    <p class="text-sm text-slate-500 font-medium">
+                        <span class="font-bold">Date:</span> 
+                    </p>
+                </div>
+                <!-- Past News Snippet 3 -->
+                <div class="bg-white rounded-2xl p-6 shadow-md">
+                    <h3 class="text-2xl font-bold mb-4 text-sky-600"></h3>
+                    <p class="text-slate-600 mb-4">
+                       <!-- The MSMF Annual Fund Conference was a huge success, with record attendance and insightful discussions from industry leaders. A full recap is available on our blog.
+                    --></p>
+                    <p class="text-sm text-slate-500 font-medium">
+                        <span class="font-bold">Date:</span> 
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-200 border-t border-slate-300 py-10">
+        <div class="container mx-auto px-6 text-center text-sm text-slate-500">
+            <p>&copy; 2024 Maynooth Student Managed Fund. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        // Toggle mobile navigation menu
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('hidden');
+            navMenu.classList.toggle('flex');
+        });
+    </script>
+</body>
+</html>
